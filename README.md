@@ -1,6 +1,6 @@
 
 # 计算机视觉实验六：基于 Inception-v3 的服装图像分类
-
+冉康 202410315072 人工智能242
 ## 一、实验目的
 
 1. 理解深度学习中卷积神经网络的基本原理，了解 Inception-v3 网络模型的结构及特点。
@@ -60,13 +60,8 @@ device = torch.device(
 print("当前使用设备：", device)
 ```
 
-**实验截图位置：**
+<img width="1200" height="77" alt="image" src="https://github.com/user-attachments/assets/95440207-0f82-4d74-ac19-6ddbb7e24ecc" />
 
-![步骤一：导入实验库及运行环境](images/实验六-步骤一.png)
-
-截图要求：展示 Python 导入库、Batch Size 设置以及当前计算设备的输出结果。
-
----
 
 ### 2. 加载 Fashion-MNIST 数据集并进行预处理
 
@@ -112,13 +107,8 @@ print("训练集数量：", len(train_full))
 print("测试集数量：", len(test_full))
 ```
 
-**实验截图位置：**
+<img width="356" height="235" alt="image" src="https://github.com/user-attachments/assets/3180155a-b3db-46f5-9575-12e4b80c5f22" />
 
-![步骤二：数据集加载与预处理](images/实验六-步骤二.png)
-
-截图要求：展示数据集成功加载，以及训练集和测试集的数量输出。
-
----
 
 ### 3. 随机抽取实验数据并创建数据加载器
 
@@ -175,13 +165,7 @@ print("训练批次数量：", len(train_loader))
 print("测试批次数量：", len(test_loader))
 ```
 
-**实验截图位置：**
-
-![步骤三：数据抽取与加载器创建](images/实验六-步骤三.png)
-
-截图要求：展示训练数据和测试数据的随机抽取过程，以及两个 DataLoader 的批次数量。
-
----
+<img width="325" height="138" alt="image" src="https://github.com/user-attachments/assets/ec4a2a1a-a72c-4fff-99f6-150b2764ecee" />
 
 ### 4. 构建 Inception-v3 预训练模型
 
@@ -215,13 +199,8 @@ model = model.to(device)
 print(model)
 ```
 
-**实验截图位置：**
+<img width="1111" height="395" alt="image" src="https://github.com/user-attachments/assets/2ce4a59d-d46d-4c8b-9c35-504e53124ffb" />
 
-![步骤四：构建 Inception-v3 模型](images/实验六-步骤四.png)
-
-截图要求：展示模型网络结构，重点显示最后的全连接层输出为10个类别。
-
----
 
 ### 5. 设置优化器和损失函数
 
@@ -250,13 +229,8 @@ print("学习率：0.0001")
 print("损失函数：CrossEntropyLoss")
 ```
 
-**实验截图位置：**
+<img width="532" height="182" alt="image" src="https://github.com/user-attachments/assets/425b33fa-cc73-4313-8f44-a18f11d9f0b5" />
 
-![步骤五：设置优化器与损失函数](images/实验六-步骤五.png)
-
-截图要求：展示 Adam 优化器、学习率以及交叉熵损失函数的设置结果。
-
----
 
 ### 6. 模型训练与测试
 
@@ -367,13 +341,8 @@ for epoch in range(epochs):
     )
 ```
 
-**实验截图位置：**
+<img width="500" height="406" alt="image" src="https://github.com/user-attachments/assets/efad18c3-bca6-4790-88e9-a3d4b32bafa6" />
 
-![步骤六：模型训练与测试](images/实验六-步骤六.png)
-
-截图要求：展示模型训练过程，尽量让控制台完整显示10轮训练输出，包括每轮的 loss 和 acc。
-
----
 
 ### 7. 输出最终实验结果
 
@@ -406,13 +375,8 @@ print("最低测试损失：", min(losses))
 print("\n实验运行完成！")
 ```
 
-**实验截图位置：**
+<img width="496" height="200" alt="image" src="https://github.com/user-attachments/assets/3c0286a4-79e5-4586-a71a-334e71e00554" />
 
-![步骤七：最终实验结果](images/实验六-步骤七.png)
-
-截图要求：展示最终测试准确率、最终测试损失、最高测试准确率和最低测试损失。
-
----
 
 ## 四、实验结果分析
 
